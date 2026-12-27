@@ -1,0 +1,28 @@
+{
+  "model": "HistGradientBoostingClassifier",
+  "test_roc_auc": 0.8283,
+  "test_accuracy": 0.752,
+  "test_recall": 0.7981,
+  "test_precision": 0.7307,
+  "test_f1": 0.7629,
+  "test_log_loss": 0.5041,
+  "ozellik_sirasi": [
+    "Age",
+    "Sex",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Stroke",
+    "HighBP"
+  ]
+}
